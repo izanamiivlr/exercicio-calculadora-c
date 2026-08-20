@@ -41,6 +41,5 @@ Resultado: 5.00
 - Tratamento de exceções (divisão por zero e operação inválida)
 - Variáveis e tipos de dados em C (`float`, `char`)
 
-## 👤 Autor
 
 Feito como exercício de prática da disciplina de Algoritmos e Pensamento Computacional.
